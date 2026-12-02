@@ -1,6 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belfair Community Explorer</title>
+
+    <style>
+
+        b.photo-locations {
+    min-height: 400px;
+}
+
+.location-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.location {
+    display: block;
+    text-decoration: none;
+    color: white;
+    background: rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.location:hover {
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.15);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.location h3 {
+    margin-top: 0;
+    color: #ff9ff3;
+}
+
+.location p {
+    margin-bottom: 0;
+    color: #ddd;
+    font-size: 0.95rem;
+}ody {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: white;
+        }
+
+        .location-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .location {
+            display: block;
+            text-decoration: none;
+            color: white;
+            background: rgba(255,255,255,0.08);
+            padding: 12px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .location:hover {
+            background: rgba(255,255,255,0.18);
+            transform: translateX(5px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Your dashboard content goes here -->
+
+</body>
+</html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Belfair Community Explorer</title>
@@ -109,56 +189,32 @@
         <a href="#" class="btn">View Gallery</a>
     </div>
 </header>
+<section class="card photo-locations">
+    <h2>📍 Recent Photo Locations</h2>
 
-<section class="section">
-    <h2>📍 Explore Belfair</h2>
+    <div class="location-grid">
 
-    <div class="grid">
-        <div class="card">
-            <h3>Theler Wetlands</h3>
-            <p>Boardwalks, wildlife, and sunrise photography.</p>
-        </div>
+        <a class="location" href="https://www.google.com/maps/search/?api=1&query=Belfair+State+Park" target="_blank">
+            <h3>🌲 Belfair State Park</h3>
+            <p>Saltwater views, forests, and sunset photography.</p>
+        </a>
 
-        <div class="card">
-            <h3>Belfair State Park</h3>
-            <p>Beach access, forest trails, and Hood Canal views.</p>
-        </div>
+        <a class="location" href="https://www.google.com/maps/search/?api=1&query=Theler+Wetlands" target="_blank">
+            <h3>🦅 Theler Wetlands</h3>
+            <p>Wildlife, birds, boardwalks, and nature scenes.</p>
+        </a>
+        <a class="location" href="https://www.google.com/maps/search/?api=1&query=Hood+Canal" target="_blank">
+            <h3>🌅 Hood Canal</h3>
+            <p>Scenic views and marine life.</p>
+        </a>
 
-        <div class="card">
-            <h3>Hood Canal</h3>
-            <p>Sunsets, reflections, and waterfront scenery.</p>
-        </div>
+        <a class="location" href="https://www.google.com/maps/search/?api=1&query=Twanoh+State+Park" target="_blank">
+            <h3>🏞️ Twanoh State Park</h3>
+            <p>Beach photography and forest trails.</p>
+        </a>
 
-        <div class="card">
-            <h3>Mount Walker</h3>
-            <p>Panoramic views of Puget Sound and Olympic Mountains.</p>
-        </div>
     </div>
-</section>
 
-<section class="section">
-    <h2>📷 Photography Dashboard</h2>
-
-    <div class="grid">
-        <div class="card">
-            <h3>🌅 Sunrise</h3>
-            <p>Track the best morning photography opportunities.</p>
-        </div>
-
-        <div class="card">
-            <h3>🌤 Weather</h3>
-            <p>Cloud cover, visibility, and shooting conditions.</p>
-        </div>
-
-        <div class="card">
-            <h3>📍 Photo Map</h3>
-            <p>Favorite photo spots around Belfair.</p>
-        </div>
-
-        <div class="card">
-            <h3>🏆 Weekly Challenge</h3>
-            <p>Capture wildlife, waterfalls, or Hood Canal sunsets.</p>
-        </div>
     </div>
 </section>
 
